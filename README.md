@@ -22,6 +22,8 @@ They are solely provided for researchers and educators who wish to use the datas
 
 ## Pre-trained Models
 
+The ZITS++ model_256 and model_512 pretrained weights are licensed under the [Apache License 2.0](LICENSE), the same as this repository.
+
 1. model_256: [Download](https://1drv.ms/u/s!AqmYPmoRZryegR1XjcmbjLV2OTk1?e=ToOT2d).
 
 2. model_512: [Download](https://1drv.ms/u/s!AqmYPmoRZryegR9OPEgqq7LvgqJR?e=4Erzvr).
